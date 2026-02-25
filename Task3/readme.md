@@ -40,11 +40,11 @@
 
 ### 3.2 Защита данных In transit
 
-| Вид защиты                     | Инструменты      | 
-|:-------------------------------|:-----------------|
-| TLS/SSL сертификаты            | КриптоПРО CSP    | 
-| API Gateway                    | MinIO Encryption | 
-| VPN                            | OpenVPN          |
+| Вид защиты                     | Инструменты                    | 
+|:-------------------------------|:-------------------------------|
+| TLS/SSL сертификаты            | КриптоПРО CSP                  | 
+| API Gateway                    | Аутентификация через Keycloak  | 
+| VPN                            | OpenVPN                        |
 
 
 ### 3.3 Контроль данных и средства наблюдения 
@@ -63,3 +63,26 @@
 |:---------------------|:---------------------|
 | IAM                  | Keycloak             | 
 | RBAC / ABAC          | Keycloak             |
+
+### 3.5 Защита данных In use
+
+| Вид защиты       | Инструменты       | 
+|:-----------------|:------------------|
+| RASP             | Imperva RASP      |
+
+### 3.6 DLP/контроль аномалий поведения
+
+| Вид защиты       | Инструменты       | 
+|:-----------------|:------------------|
+| DLP и мониторинг | Solar SafeInspect |
+
+
+## Итоговая матрица
+
+| Категория данных       | Теги        | Защита при хранении                                                                  | Защита при передаче                                                        | 
+|:-----------------------|:------------|:-------------------------------------------------------------------------------------|:---------------------------------------------------------------------------|
+| Персональные данные    | PII         | TDE Postgres Pro, ClickHouse Encryption, MinIO Encryption, DataHub                   | Apache Nifi, DataHub, Solar SafeInspect, Keycloak, КриптоПРО CSP, OpenVPN  |
+| Медицинская информация | PHI         | TDE Postgres Pro, ClickHouse Encryption, MinIO Encryption, DataHub                   | Apache Nifi, DataHub, Solar SafeInspect, Keycloak, КриптоПРО CSP, OpenVPN  | 
+| Финансовая информация  | finance     | TDE Postgres Pro, ClickHouse Encryption, MinIO Encryption, DataHub                   | Apache Nifi, DataHub, Solar SafeInspect, Keycloak, КриптоПРО CSP, OpenVPN  | 
+| Операционные данные    | operational | HashiCorp Vault, Keycloak, TDE Postgres Pro, ClickHouse Encryption, MinIO Encryption | Apache Nifi, DataHub, Solar SafeInspect, Keycloak, КриптоПРО CSP, OpenVPN  | 
+| Публичные данные       | public      | TDE Postgres Pro                                                                     | TLS 1.3                                                                    |

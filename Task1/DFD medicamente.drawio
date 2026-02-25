@@ -1,98 +1,98 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
   <diagram name="Страница — 1" id="zhk6TirmNx9-NZdx8Tox">
-    <mxGraphModel dx="1158" dy="829" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1865" dy="1282" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="I9182xESS6_1us6amdg2-1" value="Список пациентов (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-1" value="Список пациентов (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" parent="1" vertex="1">
           <mxGeometry x="1091" y="125" width="300" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-2" value="Запись пациента к врачу (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-2" value="Запись пациента к врачу (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" parent="1" vertex="1">
           <mxGeometry x="570" y="320" width="300" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-3" value="Данные пациента (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-3" value="Данные пациента (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" parent="1" vertex="1">
           <mxGeometry x="1091" y="205" width="300" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-4" target="I9182xESS6_1us6amdg2-54">
+        <mxCell id="I9182xESS6_1us6amdg2-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-4" target="I9182xESS6_1us6amdg2-54" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-60" value="Результаты анализов" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-59">
+        <mxCell id="I9182xESS6_1us6amdg2-60" value="Результаты анализов&lt;br&gt;(&lt;b&gt;PII&lt;/b&gt;: ФИО,&amp;nbsp;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;PHI&lt;/b&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;: виды анализов, результаты, трактовка результатов)&lt;/span&gt;," style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-59" vertex="1" connectable="0">
           <mxGeometry x="-0.0541" y="-3" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="63" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-4" value="Список анализов за день (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-4" value="Список анализов за день (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" parent="1" vertex="1">
           <mxGeometry x="670" y="515" width="300" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-6" value="Финансовая информация (1C бухгалтерия)&amp;nbsp;" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-6" value="Финансовая информация (1C бухгалтерия)&amp;nbsp;" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" parent="1" vertex="1">
           <mxGeometry x="780" y="830" width="330" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=block;startFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-7" target="I9182xESS6_1us6amdg2-93">
+        <mxCell id="I9182xESS6_1us6amdg2-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=block;startFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="I9182xESS6_1us6amdg2-7" target="I9182xESS6_1us6amdg2-93" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="870" y="1125" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-85" value="Информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-83">
+        <mxCell id="I9182xESS6_1us6amdg2-85" value="Информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-83" vertex="1" connectable="0">
           <mxGeometry x="-0.2333" relative="1" as="geometry">
             <mxPoint x="15" y="-15" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-7" value="Информация о закупках (1С торговля и склад)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-7" value="Информация о закупках (1С торговля и склад)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" parent="1" vertex="1">
           <mxGeometry x="436" y="1110" width="330" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-8" target="I9182xESS6_1us6amdg2-12">
+        <mxCell id="I9182xESS6_1us6amdg2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-8" target="I9182xESS6_1us6amdg2-12" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-14" value="Информация о пациенте" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-13">
+        <mxCell id="I9182xESS6_1us6amdg2-14" value="Информация о пациенте" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-13" vertex="1" connectable="0">
           <mxGeometry x="0.1184" y="4" relative="1" as="geometry">
             <mxPoint x="-5" y="-11" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-8" value="Заполнение анкеты" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-8" value="Заполнение анкеты" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="320" y="100" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-9" target="I9182xESS6_1us6amdg2-8">
+        <mxCell id="I9182xESS6_1us6amdg2-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-9" target="I9182xESS6_1us6amdg2-8" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-11" value="Информация о пациенте" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-10">
+        <mxCell id="I9182xESS6_1us6amdg2-11" value="Информация о пациенте &lt;br&gt;(&lt;b&gt;PII&lt;/b&gt;: ФИО, дата рождения, телефон, email,&lt;br&gt;Адрес прописки, место работы или учёбы,&lt;div&gt;&lt;b&gt;PHI&lt;/b&gt;: хронические заболевания)&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-10" vertex="1" connectable="0">
           <mxGeometry x="0.3146" y="-3" relative="1" as="geometry">
-            <mxPoint x="-35" y="-28" as="offset" />
+            <mxPoint x="-26" y="57" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-9" value="Пациент" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-9" value="Пациент" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="50" y="115" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-12" target="I9182xESS6_1us6amdg2-17">
+        <mxCell id="I9182xESS6_1us6amdg2-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-12" target="I9182xESS6_1us6amdg2-17" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="140" y="144.9999999999999" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-18" value="Информация о пациенте" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-16">
+        <mxCell id="I9182xESS6_1us6amdg2-18" value="Информация о пациенте" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-16" vertex="1" connectable="0">
           <mxGeometry x="0.0381" relative="1" as="geometry">
             <mxPoint y="-15" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-12" value="Сотрудник рецепшена" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-12" value="Сотрудник рецепшена" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="570" y="115" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-17" target="I9182xESS6_1us6amdg2-3">
+        <mxCell id="I9182xESS6_1us6amdg2-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-17" target="I9182xESS6_1us6amdg2-3" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="880" y="220" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-34" value="Информация о пациенте" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-33">
+        <mxCell id="I9182xESS6_1us6amdg2-34" value="Информация о пациенте&lt;br&gt;(&lt;b&gt;PII&lt;/b&gt;: ФИО, дата рождения, телефон, email,&lt;br&gt;Адрес прописки, место работы или учёбы,&lt;div&gt;&lt;b&gt;PHI&lt;/b&gt;: хронические заболевания)&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-33" vertex="1" connectable="0">
           <mxGeometry x="-0.1458" y="-3" relative="1" as="geometry">
-            <mxPoint x="33" y="-18" as="offset" />
+            <mxPoint x="33" y="27" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-17" value="Добавление нового поциента" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-17" value="Добавление нового поциента" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="840" y="100" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-17" target="I9182xESS6_1us6amdg2-1">
+        <mxCell id="I9182xESS6_1us6amdg2-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-17" target="I9182xESS6_1us6amdg2-1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1020" y="140" />
@@ -100,108 +100,108 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-20" value="Информация о пациенте" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-19">
+        <mxCell id="I9182xESS6_1us6amdg2-20" value="Информация о пациенте&lt;div&gt;&lt;b&gt;PII&lt;/b&gt;: ФИО, дата рождения, телефон&lt;br&gt;&lt;div&gt;email&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-19" vertex="1" connectable="0">
           <mxGeometry x="-0.1592" y="-1" relative="1" as="geometry">
-            <mxPoint y="-14" as="offset" />
+            <mxPoint x="18" y="-26" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-22" target="I9182xESS6_1us6amdg2-23">
+        <mxCell id="I9182xESS6_1us6amdg2-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-22" target="I9182xESS6_1us6amdg2-23" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-22" value="Сотрудник рецепшена" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-22" value="Сотрудник рецепшена" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="50" y="310" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-23" target="I9182xESS6_1us6amdg2-2">
+        <mxCell id="I9182xESS6_1us6amdg2-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-23" target="I9182xESS6_1us6amdg2-2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-23" value="Запись на прием" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-23" value="Запись на прием" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="334" y="295" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-26" value="Информация о записи пациента&amp;nbsp;&lt;div&gt;к определенному врачу&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-26" value="Информация о записи пациента&amp;nbsp;&lt;div&gt;к определенному врачу&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
           <mxGeometry x="220" y="310" as="geometry">
             <mxPoint x="19" y="8" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-28" target="I9182xESS6_1us6amdg2-2">
+        <mxCell id="I9182xESS6_1us6amdg2-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-28" target="I9182xESS6_1us6amdg2-2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-31" value="Просмотр информации о приемах" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-30">
+        <mxCell id="I9182xESS6_1us6amdg2-31" value="Просмотр информации о приемах" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-30" vertex="1" connectable="0">
           <mxGeometry x="0.1738" relative="1" as="geometry">
             <mxPoint x="24" y="-15" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-28" value="Врач" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-28" value="Врач" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="1150" y="310" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-32" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Информация о записи пациента&amp;nbsp;&lt;/span&gt;&lt;div style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;к определенному врачу&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="414" y="285" width="200" height="50" as="geometry" />
+        <mxCell id="I9182xESS6_1us6amdg2-32" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Информация о записи пациента&amp;nbsp;&lt;/span&gt;&lt;div style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;к определенному врачу&lt;br&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;(&lt;/span&gt;&lt;b&gt;PII&lt;/b&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;: ФИО, телефон)&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="407" y="280" width="200" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-36" value="Регистрация нового пациента&amp;nbsp;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-36" value="Регистрация нового пациента&amp;nbsp;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" parent="1" vertex="1">
           <mxGeometry x="34" y="40" width="290" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-37" value="Запись на прием" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-37" value="Запись на прием" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" parent="1" vertex="1">
           <mxGeometry x="34" y="250" width="290" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-38" value="Ведение медицинской информации" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-38" value="Ведение медицинской информации" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" parent="1" vertex="1">
           <mxGeometry x="34" y="440" width="380" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-39" target="I9182xESS6_1us6amdg2-40">
+        <mxCell id="I9182xESS6_1us6amdg2-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-39" target="I9182xESS6_1us6amdg2-40" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-42" value="Анализы" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-41">
+        <mxCell id="I9182xESS6_1us6amdg2-42" value="Анализы" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-41" vertex="1" connectable="0">
           <mxGeometry x="-0.2471" y="4" relative="1" as="geometry">
             <mxPoint x="11" y="-11" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-39" target="I9182xESS6_1us6amdg2-49">
+        <mxCell id="I9182xESS6_1us6amdg2-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-39" target="I9182xESS6_1us6amdg2-49" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-52" value="Медицинская информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-50">
+        <mxCell id="I9182xESS6_1us6amdg2-52" value="Медицинская информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-50" vertex="1" connectable="0">
           <mxGeometry x="0.0484" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-39" value="Пациент" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-39" value="Пациент" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="40" y="505" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-40" target="I9182xESS6_1us6amdg2-43">
+        <mxCell id="I9182xESS6_1us6amdg2-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-40" target="I9182xESS6_1us6amdg2-43" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-45" value="Анализы" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-44">
+        <mxCell id="I9182xESS6_1us6amdg2-45" value="Анализы" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-44" vertex="1" connectable="0">
           <mxGeometry x="-0.3647" y="-1" relative="1" as="geometry">
             <mxPoint x="14" y="-16" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-40" value="Сдача анализов" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-40" value="Сдача анализов" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="240" y="490" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-43" target="I9182xESS6_1us6amdg2-4">
+        <mxCell id="I9182xESS6_1us6amdg2-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-43" target="I9182xESS6_1us6amdg2-4" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-43" value="Лаборатория" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-43" value="Лаборатория" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="462" y="505" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-47" value="Результаты анализов" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="590" y="490" width="60" height="30" as="geometry" />
+        <mxCell id="I9182xESS6_1us6amdg2-47" value="Результаты анализов&lt;br&gt;&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;(&lt;/span&gt;&lt;b style=&quot;font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;PII&lt;/b&gt;&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;: ФИО,&amp;nbsp;&lt;/span&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;PHI&lt;/b&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;: виды анализов, результаты, трактовка результатов)&lt;/span&gt;&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;,&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="607" y="475" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-48" target="I9182xESS6_1us6amdg2-54">
+        <mxCell id="I9182xESS6_1us6amdg2-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-48" target="I9182xESS6_1us6amdg2-54" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-48" value="Врач" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-48" value="Врач" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="466" y="610" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-49" target="I9182xESS6_1us6amdg2-48">
+        <mxCell id="I9182xESS6_1us6amdg2-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="I9182xESS6_1us6amdg2-49" target="I9182xESS6_1us6amdg2-48" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-53" value="Результаты обследования" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-51">
+        <mxCell id="I9182xESS6_1us6amdg2-53" value="Результаты обследования" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-51" vertex="1" connectable="0">
           <mxGeometry x="-0.096" relative="1" as="geometry">
             <mxPoint x="2" y="-30" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-49" value="Прием у врача" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-49" value="Прием у врача" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="244" y="595" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-54" target="I9182xESS6_1us6amdg2-48">
+        <mxCell id="I9182xESS6_1us6amdg2-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="I9182xESS6_1us6amdg2-54" target="I9182xESS6_1us6amdg2-48" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="820" y="675" />
@@ -209,114 +209,114 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-58" value="Результаты анализов, &lt;br&gt;медицинская информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-57">
+        <mxCell id="I9182xESS6_1us6amdg2-58" value="Результаты анализов&lt;br&gt;(&lt;b&gt;PII&lt;/b&gt;: ФИО,&amp;nbsp;&lt;b style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;PHI&lt;/b&gt;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;: виды анализов, результаты, трактовка результатов)&lt;/span&gt;, &lt;br&gt;медицинская информация&lt;br&gt;(&lt;b&gt;PII&lt;/b&gt;: ФИО, дата рождения,&amp;nbsp;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;PHI&lt;/b&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;: &lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;хронические заболевания,&amp;nbsp;&lt;/font&gt; &lt;/font&gt;результаты обследований,&amp;nbsp;мед. карта, заключения врача&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;)&lt;/font&gt;," style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-57" vertex="1" connectable="0">
           <mxGeometry x="0.1263" y="-1" relative="1" as="geometry">
-            <mxPoint y="21" as="offset" />
+            <mxPoint x="-25" y="36" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-54" value="Данные пациента (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-54" value="Данные пациента (Excel)" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" parent="1" vertex="1">
           <mxGeometry x="670" y="620" width="300" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-56" value="Заключение" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="590" y="600" width="60" height="30" as="geometry" />
+        <mxCell id="I9182xESS6_1us6amdg2-56" value="Заключение" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="580" y="610" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-61" value="Ведение финансовой информации" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-61" value="Ведение финансовой информации" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" parent="1" vertex="1">
           <mxGeometry x="34" y="745" width="380" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-62" value="Учёт товарно-материальных ценностей (ТМЦ)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-62" value="Учёт товарно-материальных ценностей (ТМЦ)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;" parent="1" vertex="1">
           <mxGeometry x="40" y="1010" width="406" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-63" target="I9182xESS6_1us6amdg2-64">
+        <mxCell id="I9182xESS6_1us6amdg2-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-63" target="I9182xESS6_1us6amdg2-64" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-66" value="Оплата за медицинские услуги" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-65">
+        <mxCell id="I9182xESS6_1us6amdg2-66" value="Оплата за медицинские услуги" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-65" vertex="1" connectable="0">
           <mxGeometry x="-0.1181" y="1" relative="1" as="geometry">
             <mxPoint x="5" y="-34" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-63" value="Пациент" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-63" value="Пациент" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="30" y="820" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-64" target="I9182xESS6_1us6amdg2-90">
+        <mxCell id="I9182xESS6_1us6amdg2-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-64" target="I9182xESS6_1us6amdg2-90" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-71" value="Оплата" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-68">
+        <mxCell id="I9182xESS6_1us6amdg2-71" value="Оплата" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-68" vertex="1" connectable="0">
           <mxGeometry x="-0.0648" y="3" relative="1" as="geometry">
             <mxPoint y="-12" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-64" value="Кассир" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-64" value="Кассир" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="244" y="820" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-67" target="I9182xESS6_1us6amdg2-6">
+        <mxCell id="I9182xESS6_1us6amdg2-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-67" target="I9182xESS6_1us6amdg2-6" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-70" value="Информация о принятии&lt;div&gt;денежных средств&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-69">
+        <mxCell id="I9182xESS6_1us6amdg2-70" value="Информация о принятии&lt;div&gt;денежных средств&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-69" vertex="1" connectable="0">
           <mxGeometry x="-0.0929" relative="1" as="geometry">
             <mxPoint x="3" y="-35" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-67" value="ККТ" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-67" value="ККТ" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="550" y="820" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-72" target="I9182xESS6_1us6amdg2-74">
+        <mxCell id="I9182xESS6_1us6amdg2-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="I9182xESS6_1us6amdg2-72" target="I9182xESS6_1us6amdg2-74" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-89" value="Финансовая информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-75">
+        <mxCell id="I9182xESS6_1us6amdg2-89" value="Финансовая информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-75" vertex="1" connectable="0">
           <mxGeometry x="0.1715" y="1" relative="1" as="geometry">
             <mxPoint x="-23" y="-24" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-72" value="Бухгалтер" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-72" value="Бухгалтер" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="30" y="920.5" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-74" target="I9182xESS6_1us6amdg2-6">
+        <mxCell id="I9182xESS6_1us6amdg2-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-74" target="I9182xESS6_1us6amdg2-6" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-77" value="Финансовая информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-76">
+        <mxCell id="I9182xESS6_1us6amdg2-77" value="Финансовая информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-76" vertex="1" connectable="0">
           <mxGeometry x="0.3443" relative="1" as="geometry">
             <mxPoint x="31" y="-25" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-74" value="Работа с финансовой информацией" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-74" value="Работа с финансовой информацией" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="316" y="900" width="91" height="91" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-79" target="I9182xESS6_1us6amdg2-80">
+        <mxCell id="I9182xESS6_1us6amdg2-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-79" target="I9182xESS6_1us6amdg2-80" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-79" value="&lt;span style=&quot;text-align: left;&quot;&gt;Сотрудник склада&lt;/span&gt;" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-79" value="&lt;span style=&quot;text-align: left;&quot;&gt;Сотрудник склада&lt;/span&gt;" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="56" y="1100" width="100" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-81" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-80" target="I9182xESS6_1us6amdg2-7">
+        <mxCell id="I9182xESS6_1us6amdg2-81" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-80" target="I9182xESS6_1us6amdg2-7" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-80" value="Учет ТМЦ" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-80" value="Учет ТМЦ" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="236" y="1085" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-82" value="Финансовая информация (1C бухгалтерия)&amp;nbsp;" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-82" value="Финансовая информация (1C бухгалтерия)&amp;nbsp;" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=center;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" parent="1" vertex="1">
           <mxGeometry x="435" y="1200" width="330" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-87" value="Закупки" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-87" value="Закупки" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="156" y="1090" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-88" value="Закупки" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-88" value="Закупки" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="340" y="1090" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-90" target="I9182xESS6_1us6amdg2-67">
+        <mxCell id="I9182xESS6_1us6amdg2-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="I9182xESS6_1us6amdg2-90" target="I9182xESS6_1us6amdg2-67" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-92" value="Оплата" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-91">
+        <mxCell id="I9182xESS6_1us6amdg2-92" value="Оплата" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-91" vertex="1" connectable="0">
           <mxGeometry x="-0.0942" y="-1" relative="1" as="geometry">
             <mxPoint x="-2" y="-16" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-90" value="Прием оплаты" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-90" value="Прием оплаты" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="407" y="805" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-93" value="Обмен информацией" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-93" value="Обмен информацией" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
           <mxGeometry x="880" y="1085" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=block;startFill=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="I9182xESS6_1us6amdg2-93" target="I9182xESS6_1us6amdg2-82">
+        <mxCell id="I9182xESS6_1us6amdg2-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=block;startFill=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="I9182xESS6_1us6amdg2-93" target="I9182xESS6_1us6amdg2-82" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="950" y="1180" as="sourcePoint" />
             <mxPoint x="1064" y="1180" as="targetPoint" />
@@ -325,72 +325,72 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-95" value="Информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="I9182xESS6_1us6amdg2-94">
+        <mxCell id="I9182xESS6_1us6amdg2-95" value="Информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="I9182xESS6_1us6amdg2-94" vertex="1" connectable="0">
           <mxGeometry x="-0.2333" relative="1" as="geometry">
             <mxPoint x="-52" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-97" value="Data minimization" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-97" value="Data minimization" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="407" y="155" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-98" value="Теги: PII, PHI&lt;br&gt;Шифрование: TLS 1.3, &lt;br&gt;Согласие на обработку ПД" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
-          <mxGeometry x="920" y="55" width="160" height="45" as="geometry" />
+        <mxCell id="I9182xESS6_1us6amdg2-98" value="Теги: PII, PHI&lt;br&gt;Шифрование: TLS 1.3, &lt;br&gt;Согласие на обработку ПД" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="820" y="40" width="160" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-99" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-99" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="1410" y="200" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-101" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-101" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="1410" y="120" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-102" value="Auth +&lt;br&gt;RBAC/ABAC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-102" value="Auth +&lt;br&gt;RBAC/ABAC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="700" y="165" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-103" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-103" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="650" y="370" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-104" value="Auth +&lt;br&gt;RBAC/ABAC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-104" value="Auth +&lt;br&gt;RBAC/ABAC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="183" y="370" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-106" value="Теги: PII, operational&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-106" value="Теги: PII, operational&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="400" y="370" width="160" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-107" value="Auth +&lt;br&gt;RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-107" value="Auth +&lt;br&gt;RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="940" y="375" width="150" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-108" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-108" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="990" y="505" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-109" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-109" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="990" y="610" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-110" value="Теги: PHI&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
-          <mxGeometry x="560" y="720" width="160" height="45" as="geometry" />
+        <mxCell id="I9182xESS6_1us6amdg2-110" value="Теги: PHI&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="900" y="675" width="160" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-114" value="Теги: PHI&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
-          <mxGeometry x="550" y="562" width="160" height="45" as="geometry" />
+        <mxCell id="I9182xESS6_1us6amdg2-114" value="Теги: PHI&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="460" y="562" width="160" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-115" value="Теги: PHI&lt;br&gt;Auth&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
-          <mxGeometry x="540" y="445" width="160" height="45" as="geometry" />
+        <mxCell id="I9182xESS6_1us6amdg2-115" value="Теги: PHI&lt;br&gt;Auth&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="400" y="440" width="160" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-116" value="Теги: finance&lt;br&gt;Auth&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-116" value="Теги: finance&lt;br&gt;Auth&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="620" y="875.5" width="160" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-117" value="Теги: finance&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-117" value="Теги: finance&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="620" y="960" width="160" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-118" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-118" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="990" y="870" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-119" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-119" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="562" y="1240" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-120" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-120" value="AES-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="560" y="1150" width="120" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-121" value="Теги: finance,&amp;nbsp;operational&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-121" value="Теги: finance,&amp;nbsp;operational&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="930" y="1180" width="160" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="I9182xESS6_1us6amdg2-122" value="Теги: finance,&amp;nbsp;operational&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="I9182xESS6_1us6amdg2-122" value="Теги: finance,&amp;nbsp;operational&lt;br&gt;Auth + RBAC/ABAC&lt;br&gt;Шифрование: TLS 1.3," style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="247" y="1180" width="160" height="45" as="geometry" />
         </mxCell>
       </root>
